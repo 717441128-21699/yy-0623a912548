@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Noto Sans SC', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: #0f1117;
+  color: #e2e8f0;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #161922;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353b50;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4a5168;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent hover:bg-accent-dark text-white px-4 py-2 rounded-md text-sm font-medium transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply border border-dark-400 text-gray-300 hover:bg-dark-600 hover:text-white px-4 py-2 rounded-md text-sm font-medium transition-colors duration-150;
+  }
+
+  .btn-danger {
+    @apply bg-danger/20 text-danger hover:bg-danger/30 px-4 py-2 rounded-md text-sm font-medium transition-colors duration-150;
+  }
+
+  .btn-success {
+    @apply bg-success/20 text-success hover:bg-success/30 px-4 py-2 rounded-md text-sm font-medium transition-colors duration-150;
+  }
+
+  .card {
+    @apply bg-dark-700 border border-dark-500 rounded-lg p-4;
+  }
+
+  .input-field {
+    @apply bg-dark-700 border border-dark-500 text-gray-200 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50 transition-colors;
+  }
+
+  .select-field {
+    @apply bg-dark-700 border border-dark-500 text-gray-200 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-accent appearance-none cursor-pointer;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium;
+  }
+
+  .badge-blue {
+    @apply badge bg-accent/20 text-accent-light;
+  }
+
+  .badge-green {
+    @apply badge bg-success/20 text-success;
+  }
+
+  .badge-yellow {
+    @apply badge bg-warning/20 text-warning;
+  }
+
+  .badge-red {
+    @apply badge bg-danger/20 text-danger;
+  }
+
+  .badge-gray {
+    @apply badge bg-dark-400 text-gray-400;
+  }
+}
